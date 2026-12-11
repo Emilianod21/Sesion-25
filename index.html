@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Página de Emiliano Macedo Díaz</title>
+
+    <meta
+        name="description"
+        content="Página de Emiliano Macedo Díaz, donde comparto mis gustos por el Fútbol, los videojuegos, el cine,
+        la música y los carros."
+    >
+
+    <meta
+        name="keywords"
+        content="Emiliano Macedo Díaz, Fútbol, videojuegos, cine, música, carros"
+    >
+
+    <meta name="author" content="Emiliano Macedo Díaz">
+    <meta
+        name="copyright"
+        content="©️ 2026 Emiliano Macedo Díaz. Todos los derechos reservados."
+    >
+
+    <!-- CSS de Bootstrap -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    >
+
+    <!-- Iconos de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Estilos de la página -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container my-4">
+
+        <!-- PRESENTACIÓN PRINCIPAL -->
+        <header id="inicio">
+            <h1>Bienvenido a la página de Emiliano Macedo Díaz</h1>
+            <p class="mb-0">
+                Esta es mi página personal creada con HTML, CSS y Bootstrap.
+            </p>
+        </header>
+
+        <!-- ALERTA -->
+        <div class="alert alert-info" role="alert">
+            ¡Bienvenido! Aquí comparto mis gustos por el Fútbol,
+            los videojuegos, el cine, la música y los carros.
+        </div>
+
+        <!-- BOTONES PARA NAVEGAR -->
+        <nav
+            class="navbar navbar-expand-lg bg-light mb-4"
+            aria-label="Secciones de la página"
+        >
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#inicio">
+                    Página de Emiliano
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu"
+                    aria-controls="menu"
+                    aria-expanded="false"
+                    aria-label="Abrir o cerrar menú"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <div class="navbar-nav gap-2 py-2">
+                        <a href="#pasatiempos" class="btn btn-primary">
+                            Mis pasatiempos
+                        </a>
+
+                        <a href="#comidas" class="btn btn-success">
+                            Mis comidas
+                        </a>
+
+                        <a href="#planes" class="btn btn-warning">
+                            Mis planes para desconectarme
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- PRESENTACIÓN CON ENCABEZADOS H2 A H6 -->
+        <section class="presentacion">
+            <!-- H2: subtítulo -->
+            <h2>Me gusta mucho el Fútbol</h2>
+
+            <!-- H3: subtema -->
+            <h3>
+                Me gusta jugar fifa con mis amigos.
+            </h3>
+
+            <!-- H4: detalles del subtema -->
+            <h4>
+                Me gusta el cine y quiero ver Avengers Doomsday.
+            </h4>
+
+            <!-- H5: información adicional -->
+            <h5>
+                Me gusta escuchar regional.
+            </h5>
+
+            <!-- H6: detalles específicos -->
+            <h6>
+                Mis pasatiempos favoritos son el escuchar música, jugar videojuegos,
+                ver fútbol y salir con mis amigos.
+            </h6>
+        </section>
+
+        <!-- CARRUSEL -->
+        <section class="mt-4" aria-labelledby="titulo-carrusel">
+            <h2 id="titulo-carrusel" class="text-primary">
+                Mis gustos en imágenes
+            </h2>
+
+            <div
+                id="carrusel"
+                class="carousel slide bg-dark"
+            >
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+                    <button
+                        type="button"
+                        data-bs-target="#carrusel"
+                        data-bs-slide-to="0"
+                        class="active"
+                        aria-current="true"
+                        aria-label="Imagen de Pumas"
+                    ></button>
+
+                    <button
+                        type="button"
+                        data-bs-target="#carrusel"
+                        data-bs-slide-to="1"
+                        aria-label="Imagen de cine"
+                    ></button>
+
+                    <button
+                        type="button"
+                        data-bs-target="#carrusel"
+                        data-bs-slide-to="2"
+                        aria-label="Imagen de Fifa"
+                    ></button>
+                </div>
+
+                <div class="carousel-inner">
+
+                    <!-- Primera imagen -->
+                    <div class="carousel-item active">
+                        <img
+                            src="Pumas.jpg"
+                            alt="Pumas UNAM"
+                        >
+
+                        <div class="carousel-caption">
+                            <h3>Fútbol</h3>
+                            <p>
+                                Emoción, rapidez y habilidad.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Segunda imagen -->
+                    <div class="carousel-item">
+                        <img
+                            src="Doomsday.jpeg"
+                            class="d-block w-100 poster"
+                            alt="Póster de la película Avengers Doomsday"
+                        >
+
+                        <div class="carousel-caption">
+                            <h3>Avengers Doomsday</h3>
+                            <p>La película que ya quiero ver.</p>
+                        </div>
+                    </div>
+
+                    <!-- Tercera imagen -->
+                    <div class="carousel-item">
+                        <img
+                            src="Fifa27.jpeg"
+                            alt="FIFA 27"
+                        >
+
+                        <div class="carousel-caption">
+                            <h3>FIFA 27</h3>
+                            <p>
+                                Jugar partidos de fifa con mis amigos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botón anterior -->
+                <button
+                    class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carrusel"
+                    data-bs-slide="prev"
+                    aria-label="Imagen anterior"
+                >
+                    <span
+                        class="carousel-control-prev-icon"
+                        aria-hidden="true"
+                    ></span>
+                </button>
+
+                <!-- Botón siguiente -->
+                <button
+                    class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carrusel"
+                    data-bs-slide="next"
+                    aria-label="Imagen siguiente"
+                >
+                    <span
+                        class="carousel-control-next-icon"
+                        aria-hidden="true"
+                    ></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- TARJETAS -->
+        <section class="mt-4" id="gustos">
+            <h2 class="text-primary">Acerca de mis gustos</h2>
+
+            <!-- Tarjeta básica -->
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3 class="card-title">Música</h3>
+
+                    <p class="card-text">
+                        Me gusta escuchar regional mexicano. Me gustan artistas como
+                        Natanael Cano, Calle 24 y Peso Pluma.
+                    </p>
+
+                    <a href="#planes" class="btn btn-primary">
+                        Conoce mis planes
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta de Pumas con imagen -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    Mi gusto por los Pumas en la liga MX.
+                </div>
+
+                <img
+                    src="Pumas.jpg"
+                    alt="Pumas UNAM 2025-2026"
+                    loading="lazy"
+                >
+
+                <div class="card-body">
+                    <h3 class="card-title"></h3>
+
+                    <p class="card-text">
+                       El fútbol ha sido mi deporte fávorito, desde que soy niño acostumbro a reunirme
+                       con mi familia a ver a los pumas jugar.
+                    </p>
+
+                    <a href="#pasatiempos" class="btn btn-success">
+                        Conoce mis pasatiempos
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta de cine con imagen -->
+            <div class="card mb-4">
+                <img
+                    src="Doomsday.jpeg"
+                    class="card-img-top poster"
+                    alt="Póster de Avengers de Doomsday"
+                    loading="lazy"
+                >
+
+                <div class="card-body">
+                    <h3 class="card-title">Cine</h3>
+
+                    <p class="card-text">
+                        Otra cosa que me gusta hacer es mirar películas, mi saga favorita es Marvel.
+                        Me gustan tanto los vengadores que ya tengo boletos para el estreno.
+                    </p>
+
+                    <a href="#planes" class="btn btn-secondary">
+                        Conoce mis planes
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta de videojuegos con imagen -->
+            <div class="card mb-4">
+                <img
+                    src="Fifa27.jpeg"
+                    alt="FIFA 27"
+                    loading="lazy"
+                >
+
+                <div class="card-body">
+                    <h3 class="card-title">Videojuegos</h3>
+
+                    <p class="card-text">
+                        Como me gusta mucho el fútbol mi juego favorito es el fifa, cada año me compro
+                        el nuevo número. Me gusta jugar con mis amigos y mi modo favorito es Ultimate Team.
+                    </p>
+
+                    <a href="#pasatiempos" class="btn btn-success">
+                        Conoce mis pasatiempos
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta de gustos -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    Carros
+                </div>
+
+                <div class="card-body">
+                    <h3 class="card-title">Tipo de carros que me gustan</h3>
+
+                    <p class="card-text">
+                        Me gustan mucho los carros deportivos, mayormente estilos alemanes como un Mercedes AMG-GT.
+                        Tambien me gustan las camionetas 4x4 todoterreno, modelos como la Ford Raptor
+                        son de mis favoritos.
+                    </p>
+
+                    <a href="#pasatiempos" class="btn btn-danger">
+                        Conoce mis pasatiempos
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TESTIMONIOS ================ -->
+        <section id="testimonios" class="mt-4">
+        <h2 class="text-primary">Testimonios</h2>
+        <p class="text-center">
+            Esto es lo que dicen los testimonios</p>
+        <div class="row g-3">
+        <!-- Testimonio 1 -->
+        <div class="col-12 col-md-4">
+            <div class="card h-100 text-center shadow">
+                <div class="card-body">
+                    <img src="Testimonio_1z.jpg"
+                        class="rounded-circle mx-auto foto-testimonio"
+                        alt="Foto de testimonio 1">
+                    <h5 class="card-title">Joel Martinez</h5>
+                    <p class="card-text">
+                        "Me encanta la página de Emiliano,y la sección
+                        de Futbol."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ TESTIMONIO 2 ============ -->
+        <div class="col-12 col-md-4">
+            <div class="card h-100 text-center shadow">
+                <div class="card-body">
+                    <img src="Testimonio_2z.jpg"
+                        class="rounded-circle mx-auto foto-testimonio"
+                        alt="Foto de testimonio 2">
+                    <h5 class="card-title">José Torres</h5>
+                    <p class="card-text">
+                        "Me gusta mucho la sección de videojuegos
+                        y los gustos de Emiliano."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ TESTIMONIO 3 ============ -->
+        <div class="col-12 col-md-4">
+            <div class="card h-100 text-center shadow">
+                <div class="card-body">
+                    <img src="Testimonio_3.jpg"
+                        class="rounded-circle mx-auto foto-testimonio"
+                        alt="Foto de testimonio 3">
+                    <h5 class="card-title">Maria Pedraza</h5>
+                    <p class="card-text">
+                        "Me gusta mucho la sección de cine y los
+                        comentarios de Emiliano."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <!-- LISTA DE PASATIEMPOS -->
+        <section id="pasatiempos" class="mt-4">
+            <h2 class="text-primary">Mis pasatiempos</h2>
+
+            <ul class="list-group">
+                <li class="list-group-item">
+                    Mirar Fútbol
+                </li>
+
+                <li class="list-group-item">
+                    Salir de antro con mis amigos.
+                </li>
+
+                <li class="list-group-item">
+                    Mirar películas.
+                </li>
+
+                <li class="list-group-item">
+                    Escuchar música regional.
+                </li>
+
+                <li class="list-group-item">
+                    Jugar fifa con mis amigos.
+                </li>
+
+                <li class="list-group-item">
+                    Salir con mi mamá.
+                </li>
+            </ul>
+        </section>
+
+        <!-- ============ TIENDA ================ -->
+        <section id="tienda" class="mt-4">
+            <h2 class="text-primary">Tienda de Emiliano</h2>
+            <p>Conoce mis productos de colección</p>
+
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card" id="tarjetaProducto">
+                    <img src="Tachos CR7.jpg"
+                     class="img-fluid mx-auto"
+                     width="200"
+                     alt="Tachos CR7">
+
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Tachos CR7
+                    </h5>
+
+                    <p class="card-text">Taquetes Nike Zoom Mercurial
+                        Superfly 9 Academy CR7 Hombre</p>
+
+                    <h4 class="text-success">$1,449.40</h4>
+
+                    <p id="mensajeProducto"
+                       class="text-danger fw-bold"
+                       style="display: none;"
+                       aria-live="polite">
+                    </p>
+
+                    <button type="button"
+                            class="btn btn-success mb-2"
+                            id="seleccionarProducto">
+                        Seleccionar producto
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-danger mb-2"
+                            id="retirarProducto">
+                        Retirar producto
+                    </button>
+                    </div>
+                </div>
+            </div>
+
+        <!-- =========== CARRITO DE COMPRAS =========== -->
+
+        <!-- Chicos, creamos una segunda columna de Bootstrap
+        dentro de la misma fila de nuestro producto.
+
+        col-12: ocupa todo el ancho en celulares.
+        col-md-6: ocupa la mitad en pantallas medianas.
+        col-lg-4: ocupa cuatro espacios de la rejilla
+        en pantallas grandes. -->
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card shadow-sm rounded-4 overflow-hidden">
+
+                <!-- Encabezado de nuestro carrito. -->
+
+                <div class="card-header bg-dark text-white">
+
+                    <i class="bi bi-cart3"></i>
+                    Mi carrito de compras
+
+                    <!-- Badge muestra un pequeño indicador
+                    con la cantidad de productos agregados. -->
+
+                    <span id="contadorCarrito"
+                          class="badge bg-warning text-dark">
+                        0
+                    </span>
+
+                </div>
+
+                <div class="card-body">
+
+                    <!-- Este mensaje desaparecerá cuando
+                    agreguemos un producto al carrito. -->
+
+                    <p id="carritoVacio" class="text-secondary">
+                        Tu carrito está vacío.
+                    </p>
+
+                    <!-- Chicos, nuestra lista inicialmente está vacía.
+                    JavaScript agregará los productos mediante el DOM. -->
+
+                    <ul id="listaCarrito"
+                        class="list-group mb-3">
+                    </ul>
+
+                    <!-- hr crea una línea divisoria. -->
+
+                    <hr>
+
+                    <h5>Total de compra:</h5>
+
+                    <!-- JavaScript actualizará el precio
+                    dependiendo de los productos agregados. -->
+
+                    <h3 id="totalCarrito" class="text-success">
+                        $0.00
+                    </h3>
+
+                    </div> <!-- Cierra card-body del carrito -->
+
+                </div> <!-- Cierra card del carrito -->
+
+            </div> <!-- Cierra columna del carrito -->
+
+        </div> <!-- Cierra row de nuestra tienda -->
+
+        </section> <!-- Cierra la sección de tienda -->
+
+        <!-- COMIDAS -->
+        <section id="comidas" class="mt-4">
+            <h2 class="text-primary">Mis comidas</h2>
+
+            <p>
+                Estas son algunas de las comidas que incluyo en mi día a día:
+            </p>
+
+            <ul class="list-group">
+                <li class="list-group-item">Huevo.</li>
+                <li class="list-group-item">Res o Pollo.</li>
+                <li class="list-group-item">Refresco.</li>
+                <li class="list-group-item">Pan.</li>
+            </ul>
+        </section>
+
+        <!-- TABLA DE PLANES -->
+        <section id="planes" class="mt-4">
+            <h2 class="text-primary">Mis planes para desconectarme</h2>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered align-middle">
+                    <caption>
+                        Actividades que disfruto hacer en mi tiempo libre.
+                    </caption>
+
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Actividad</th>
+                            <th scope="col">Plan</th>
+                            <th scope="col">Compañía</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">Salir</th>
+                            <td>Ir al antro.</td>
+                            <td>Mis amigos.</td>
+                        </tr>
+                        
+                        <tr>
+                            <th scope="row">Mirar Fútbol</th>
+                            <td>Ver a los Pumas en la liga MX.</td>
+                            <td>Mi familia.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Cine</th>
+                            <td>Ver Avengers Doomsday.</td>
+                            <td>Mi amiga.</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Videojuegos</th>
+                            <td>Jugar Fifa.</td>
+                            <td>Mis amigos.</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Música</th>
+                            <td>Escuchar regional mexicano.</td>
+                            <td>Por mi cuenta.</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+
+            <a href="#inicio" class="btn btn-outline-primary">
+                Volver al inicio
+            </a>
+        </section>
+
+        <!-- =========== OFFCANVAS: PANEL LATERAL ================= -->
+
+        <!-- =========== LISTA INTERACTIVA DE PENDIENTES =========== -->
+
+        <section id="pendientes"
+         class="mt-4 p-4 bg-white rounded-4 shadow-sm">
+
+        <h2 class="text-primary">
+
+        <i class="bi bi-list-check"></i>
+        Mis próximos planes
+
+        </h2>
+
+        <p>Agrega las actividades que te gustaría realizar.</p>
+
+        <!-- input permite que el usuario
+        escriba una nueva actividad. -->
+
+        <label for="nuevaTarea" class="form-label">
+        Nueva actividad
+        </label>
+
+        <!-- input-group permite colocar el campo de texto
+        y el botón dentro de un mismo grupo. -->
+
+        <div class="input-group mb-3">
+
+            <input type="text"
+               class="form-control"
+               id="nuevaTarea"
+               placeholder="Escribe un nuevo pendiente...">
+
+            <button type="button"
+                class="btn btn-primary"
+                id="agregarTarea">
+
+                <i class="bi bi-plus-circle"></i>
+                Agregar
+
+            </button>
+
+        </div>
+
+        <!-- ul crea una lista no ordenada.
+        li representa cada elemento de nuestra lista.
+
+        Recuerden que cada id debe ser único.
+        Pueden personalizar las actividades
+        de acuerdo con sus propios gustos. -->
+
+        <ul id="listaTareas" class="list-group mb-3">
+
+            <li id="tarea1" class="list-group-item">
+                Ver la película de Avengers Doomsday
+            </li>
+
+            <li id="tarea2" class="list-group-item">
+                Escuchar a Nata
+            </li>
+
+            <li id="tarea3" class="list-group-item">
+                Mirar la LA Liga Mx
+            </li>
+
+        </ul>
+
+        <!-- JavaScript utilizará este botón para
+        eliminar el primer elemento de nuestra lista. -->
+
+        <button type="button"
+            class="btn btn-outline-danger"
+            id="eliminarTarea">
+
+            <i class="bi bi-trash"></i>
+            Eliminar primer pendiente
+
+        </button>
+        </section>
+
+    <!-- =========== GALERÍA INTERACTIVA =========== -->
+
+    <section id="galeriaInteractiva"
+            class="mt-4 p-4 bg-white rounded-4 shadow-sm">
+
+        <h2 class="text-primary">
+            Mi galería interactiva
+        </h2>
+
+        <p>Agrega imágenes sobre tus gustos y pasatiempos.</p>
+
+        <!-- Chicos, input permite ingresar información.
+            En este caso recibiremos la URL de una imagen. -->
+
+        <label for="urlImagen" class="form-label">
+            Dirección de la imagen
+        </label>
+
+        <div class="input-group mb-3">
+
+            <input type="url"
+                class="form-control"
+                id="urlImagen"
+                placeholder="https://ejemplo.com/imagen.jpg">
+
+            <button type="button"
+                    class="btn btn-primary"
+                    id="agregarImagen">
+
+                <i class="bi bi-image"></i>
+                Agregar imagen
+
+            </button>
+
+        </div>
+
+        <!-- Chicos, este contenedor inicialmente está vacío.
+            JavaScript se encargará de agregar las imágenes.
+            row crea una fila.
+            row-cols-1 muestra una imagen por fila en móviles.
+            row-cols-md-3 muestra tres en pantallas medianas.
+            g-3 agrega separación entre los elementos. -->
+
+        <div id="contenedorGaleria"
+            class="row row-cols-1 row-cols-md-3 g-3">
+        </div>
+        </section>
+        <!-- PIE DE PÁGINA -->
+        <!-- =========== REDES SOCIALES ================= -->
+        <!-- Chicos, utilizaremos enlaces e iconos de Bootstrap.
+             target="_blank" abre el enlace en una pestaña nueva.
+             href indica la dirección de nuestra red social. -->
+        <!-- Fondo oscuro (bg-dark) para que se vean los iconos blancos -->
+        <div id="redes-sociales" class="redes-sociales d-flex gap-3 justify-content-center bg-dark p-3 rounded-4">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="instagram"
+               aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="tiktok"
+               aria-label="TikTok">
+                <i class="bi bi-tiktok"></i>
+            </a>
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="facebook"
+               aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <!-- YouTube -->
+            <a href="https://www.youtube.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="youtube"
+               aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://www.whatsapp.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="whatsapp"
+               aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+        </div>
+
+        <footer>
+            <p class="mb-1">
+                <strong>Emiliano Macedo Díaz</strong>
+            </p>
+
+            <p class="mb-0">
+                ©️ 2026. Todos los derechos reservados.
+            </p>
+        </footer>
+    </div>
+
+    <!-- JavaScript de Bootstrap para el menú y el carrusel -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript de la página -->
+    <script src="script.js"></script>
+
+</body>
+</html>
